@@ -1,10 +1,9 @@
     {
-      "version": "1.7.6",
-      "date": "2026-11-18",
+      "version": "1.7.8",
+      "date": "2026-11-26",
       "url": "https://drive.google.com/file/d/1nxSUU3aq_64Vd-rrbJG9kvQaEmgin5iR/view?usp=drive_link",
       "notes": [
-      "FMLibre probe atualizado para a 0.5.4",
-    "Reconhece a atualização do FM27 de 17/11 (Steam e Game Pass)",
-    "Aba Adversário: sugestão de transição defensiva conforme a diferença de qualidade"
+      "Leitor FMLibre atualizado para 0.5.5 (suporte à atualização do FM27 de 24/11)",
+"Finanças do clube voltam a ser lidas na Steam"
       ]
     }
