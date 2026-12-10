@@ -1,9 +1,10 @@
     {
-      "version": "1.7.9",
+      "version": "1.8.0",
       "date": "2026-12-10",
       "url": "https://drive.google.com/file/d/1nxSUU3aq_64Vd-rrbJG9kvQaEmgin5iR/view?usp=drive_link",
       "notes": [
-      "Leitor FMLibre atualizado para 0.5.7 (suporte à atualização do FM27 de 9/12)",
-"Finanças do clube voltam a ser lidas na Steam"
+      "Suporte à atualização do FM27 de 9/12 (FMLibre 0.5.7)",
+"Relatório do adversário volta a ser lido",
+"Finanças do clube voltam a ser lidas"
       ]
     }
